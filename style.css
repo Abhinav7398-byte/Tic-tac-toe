@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.scoreboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.score {
+    background: #334155;
+    padding: 15px 5px;
+    border-radius: 10px;
+}
+
+.score h2 {
+    font-size: 15px;
+    color: #cbd5e1;
+}
+
+.score p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-top: 8px;
+}
+
+.status {
+    background: #334155;
+    padding: 14px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 350px;
+    margin: auto;
+}
+
+.cell {
+    aspect-ratio: 1;
+    background: #334155;
+    border: 2px solid #475569;
+    border-radius: 12px;
+    font-size: 48px;
+    font-weight: bold;
+    color: #38bdf8;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cell:hover:not(:disabled) {
+    background: #475569;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.cell:nth-child(3n+2) {
+    color: #f472b6;
+}
+
+.cell.winner {
+    background: #166534;
+    border-color: #4ade80;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 13px 8px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#restartBtn {
+    background: #2563eb;
+}
+
+#resetBtn {
+    background: #dc2626;
+}
+
+.buttons button:hover {
+    opacity: 0.85;
+}
+
+footer {
+    margin-top: 25px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+@media(max-width: 400px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    .cell {
+        font-size: 38px;
+    }
+}
